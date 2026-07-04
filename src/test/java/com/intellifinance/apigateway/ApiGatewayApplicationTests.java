@@ -1,4 +1,4 @@
-package com.intellifinance.api_gateway;
+package com.intellifinance.apigateway;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

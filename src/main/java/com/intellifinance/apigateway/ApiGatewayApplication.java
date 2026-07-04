@@ -1,4 +1,4 @@
-package com.intellifinance.api_gateway;
+package com.intellifinance.apigateway;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
